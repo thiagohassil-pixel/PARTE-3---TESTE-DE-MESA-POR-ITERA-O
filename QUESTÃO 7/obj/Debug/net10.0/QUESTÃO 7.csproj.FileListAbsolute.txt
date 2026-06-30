@@ -1,0 +1,14 @@
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\bin\Debug\net10.0\QUESTÃO 7.exe
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\bin\Debug\net10.0\QUESTÃO 7.deps.json
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\bin\Debug\net10.0\QUESTÃO 7.runtimeconfig.json
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\bin\Debug\net10.0\QUESTÃO 7.dll
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\bin\Debug\net10.0\QUESTÃO 7.pdb
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.AssemblyInfoInputs.cache
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.AssemblyInfo.cs
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.csproj.CoreCompileInputs.cache
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.dll
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\refint\QUESTÃO 7.dll
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.pdb
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\QUESTÃO 7.genruntimeconfig.cache
+C:\Users\thiagosilva\Documents\TESTE DE MESA 3\QUESTÃO 7\obj\Debug\net10.0\ref\QUESTÃO 7.dll
